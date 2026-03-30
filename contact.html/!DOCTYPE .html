@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - Gaming4Crowds</title>
+  <style>
+    body {
+      margin:0; font-family:'Orbitron',sans-serif; color:#fff;
+      background: linear-gradient(-45deg, #0d0d0d, #1a1a1a, #111, #222);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+    }
+    @keyframes gradientBG {
+      0% {background-position:0% 50%;}
+      50% {background-position:100% 50%;}
+      100% {background-position:0% 50%;}
+    }
+    header { padding:20px; text-align:center; }
+    header h1 {
+      font-size:3rem; color:#00ffff;
+      text-shadow:0 0 20px #00ffff,0 0 40px #ff00ff;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow:0 0 10px #00ffff; }
+      to { text-shadow:0 0 30px #ff00ff,0 0 60px #00ffff; }
+    }
+    nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:bold; }
+    nav a:hover { color:#00ffff; text-shadow:0 0 10px #00ffff; }
+    .section { padding:40px; text-align:center; }
+    form {
+      max-width:500px; margin:auto; background:#1a1a1a; padding:20px;
+      border-radius:10px; box-shadow:0 0 15px #00ffff;
+    }
+    input, textarea {
+      width:100%; padding:10px; margin:10px 0; border:none; border-radius:5px;
+      font-family:'Orbitron',sans-serif;
+    }
+    button {
+      padding:12px 20px; border:none; border-radius:5px; background:#00ffff;
+      color:#000; font-weight:bold; cursor:pointer; transition:0.3s;
+    }
+    button:hover {
+      transform:scale(1.05); box-shadow:0 0 20px #ff00ff,0 0 40px #00ffff;
+    }
+    .social-links { margin-top:20px; }
+    .social-links a { margin:0 10px; color:#fff; text-decoration:none; font-weight:bold; }
+    .social-links a:hover { color:#00ffff; text-shadow:0 0 10px #00ffff; }
+    footer { background:#111; text-align:center; padding:20px; font-size:0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 GAMING4CROWDS 🎮</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="videos.html">Videos</a>
+      <a href="community.html">Community</a>
+      <a href="merch.html">Merch</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="section">
+    <h2>Contact Us</h2>
+    <p>Want to collaborate, share feedback, or just say hi? Drop us a message below!</p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="social-links">
+      <p>Or connect with us on:</p>
+      <a href="https://twitter.com" target="_blank">Twitter</a>
+      <a href="https://discord.com" target="_blank">Discord</a>
+      <a href="https://whatsapp.com/channel/0029Va6jgQB7j6g8na73C433" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+
+  <footer>© 2026 Gaming4Crowds. All Rights Reserved.</footer>
+</body>
+</html>
+

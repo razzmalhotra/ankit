@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Merch - Gaming4Crowds</title>
+  <style>
+    body {
+      margin:0; font-family:'Orbitron',sans-serif; color:#fff;
+      background: linear-gradient(-45deg, #0d0d0d, #1a1a1a, #111, #222);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+    }
+    @keyframes gradientBG {
+      0% {background-position:0% 50%;}
+      50% {background-position:100% 50%;}
+      100% {background-position:0% 50%;}
+    }
+    header { padding:20px; text-align:center; }
+    header h1 {
+      font-size:3rem; color:#00ffff;
+      text-shadow:0 0 20px #00ffff,0 0 40px #ff00ff;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow:0 0 10px #00ffff; }
+      to { text-shadow:0 0 30px #ff00ff,0 0 60px #00ffff; }
+    }
+    nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:bold; }
+    nav a:hover { color:#00ffff; text-shadow:0 0 10px #00ffff; }
+    .section { padding:40px; text-align:center; }
+    .merch-grid {
+      display:flex; justify-content:center; gap:30px; flex-wrap:wrap;
+    }
+    .merch-item {
+      background:#1a1a1a; padding:20px; border-radius:10px; width:220px;
+      box-shadow:0 0 15px #00ffff; transition:0.3s; text-align:center;
+    }
+    .merch-item:hover {
+      transform:translateY(-5px);
+      box-shadow:0 0 25px #ff00ff,0 0 50px #00ffff;
+    }
+    .merch-item img {
+      width:100%; border-radius:8px; margin-bottom:10px;
+    }
+    footer { background:#111; text-align:center; padding:20px; font-size:0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 GAMING4CROWDS 🎮</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="videos.html">Videos</a>
+      <a href="community.html">Community</a>
+      <a href="merch.html">Merch</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="section">
+    <h2>Exclusive Merch Coming Soon</h2>
+    <p>Show your support with official Gaming4Crowds gear! Hoodies, caps, and stickers will be available soon.</p>
+    <div class="merch-grid">
+      <div class="merch-item">
+        <img src="https://via.placeholder.com/200x200?text=Hoodie" alt="Hoodie">
+        <h3>Neon Hoodie</h3>
+        <p>Glow in style with our signature hoodie.</p>
+      </div>
+      <div class="merch-item">
+        <img src="https://via.placeholder.com/200x200?text=Cap" alt="Cap">
+        <h3>Gaming Cap</h3>
+        <p>Stay cool while gaming with our cap.</p>
+      </div>
+      <div class="merch-item">
+        <img src="https://via.placeholder.com/200x200?text=Sticker" alt="Sticker">
+        <h3>Sticker Pack</h3>
+        <p>Decorate your setup with neon stickers.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2026 Gaming4Crowds. All Rights Reserved.</footer>
+</body>
+</html>
+

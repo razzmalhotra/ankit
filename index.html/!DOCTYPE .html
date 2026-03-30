@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gaming4Crowds - Home</title>
+  <style>
+    body {
+      margin:0; font-family:'Orbitron',sans-serif; color:#fff;
+      background: linear-gradient(-45deg, #0d0d0d, #1a1a1a, #111, #222);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+    }
+    @keyframes gradientBG {
+      0% {background-position:0% 50%;}
+      50% {background-position:100% 50%;}
+      100% {background-position:0% 50%;}
+    }
+    header { padding:20px; text-align:center; }
+    header h1 {
+      font-size:3rem; color:#00ffff;
+      text-shadow:0 0 20px #00ffff,0 0 40px #ff00ff;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow:0 0 10px #00ffff; }
+      to { text-shadow:0 0 30px #ff00ff,0 0 60px #00ffff; }
+    }
+    nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:bold; }
+    nav a:hover { color:#00ffff; text-shadow:0 0 10px #00ffff; }
+    .hero { text-align:center; padding:40px; }
+    .hero iframe { width:80%; height:400px; border:none; box-shadow:0 0 20px #00ffff; }
+    .buttons { margin:20px; display:flex; justify-content:center; gap:20px; flex-wrap:wrap; }
+    .btn { padding:15px 25px; border:none; border-radius:5px; font-size:1rem; cursor:pointer; color:#fff; text-transform:uppercase; transition:0.3s; }
+    .youtube{background:#ff0000;} .discord{background:#5865F2;} .social{background:#1DA1F2;} .whatsapp{background:#25D366;}
+    .btn:hover{transform:scale(1.1); box-shadow:0 0 25px #00ffff,0 0 50px #ff00ff;}
+    .section{padding:40px; text-align:center;}
+    .games{display:flex; justify-content:center; gap:20px; flex-wrap:wrap;}
+    .game-card{background:#1a1a1a; padding:20px; border-radius:10px; width:200px; box-shadow:0 0 10px #00ffff; transition:0.3s;}
+    .game-card:hover{transform:translateY(-5px); box-shadow:0 0 20px #ff00ff,0 0 40px #00ffff;}
+    footer{background:#111; text-align:center; padding:20px; font-size:0.9rem;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 GAMING4CROWDS 🎮</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="videos.html">Videos</a>
+      <a href="community.html">Community</a>
+      <a href="merch.html">Merch</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Latest Live Stream</h2>
+    <iframe src="https://www.youtube.com/embed/GOfmsMyfMeo" allowfullscreen></iframe>
+  </section>
+
+  <div class="buttons">
+    <a href="https://www.youtube.com/channel/UCh3GjMgDCLiGtOMvC1scR0g" target="_blank"><button class="btn youtube">Subscribe on YouTube</button></a>
+    <a href="https://discord.com" target="_blank"><button class="btn discord">Join Discord</button></a>
+    <a href="https://whatsapp.com/channel/0029Va6jgQB7j6g8na73C433" target="_blank"><button class="btn whatsapp">Join WhatsApp</button></a>
+    <a href="https://twitter.com" target="_blank"><button class="btn social">Follow Me</button></a>
+  </div>
+
+  <section class="section">
+    <h2>Games I Play</h2>
+    <div class="games">
+      <div class="game-card">Action & FPS</div>
+      <div class="game-card">Adventure & RPG</div>
+      <div class="game-card">Battle Royale</div>
+      <div class="game-card">Horror Games</div>
+    </div>
+  </section>
+
+  <footer>© 2026 Gaming4Crowds. All Rights Reserved.</footer>
+</body>
+</html>
+
